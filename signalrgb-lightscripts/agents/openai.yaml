@@ -1,0 +1,4 @@
+interface:
+  display_name: "SignalRGB 灯效制作"
+  short_description: "用中文需求制作 SignalRGB 灯效，交付 HTML 和画布截图封面"
+  default_prompt: "用 $signalrgb-lightscripts 制作一组青色与深蓝的流动极光，加入中文的速度、方向和颜色控件。"
